@@ -1,6 +1,6 @@
 {
   "functions": {
-    "api/**/*.py": {
+    "src/app/api/compare/route.ts": {
       "maxDuration": 60
     }
   }
