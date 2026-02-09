@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg-dark1: #1a1a2e;
+  --color-bg-dark2: #16213e;
+  --color-bg-dark3: #0f3460;
+  --color-primary-start: #667eea;
+  --color-primary-end: #764ba2;
+  --color-success-start: #4facfe;
+  --color-success-end: #00f2fe;
+  --color-warning-start: #f093fb;
+  --color-warning-end: #f5576c;
+  --color-card-start: #1e2a4a;
+  --color-card-end: #2d3a5a;
+  --color-text-primary: #e2e8f0;
+  --color-text-secondary: #a0aec0;
+  --color-pos-noun: #4facfe;
+  --color-pos-verb: #f093fb;
+  --color-pos-det: #43e97b;
+  --color-pos-adv: #fa709a;
+  --color-pos-foreign: #ffecd2;
+  --color-pos-chinese: #a8edea;
+}
+
+body {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: #e2e8f0;
+  min-height: 100vh;
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+::-webkit-scrollbar-thumb {
+  background: #667eea;
+  border-radius: 4px;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
